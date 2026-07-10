@@ -1,0 +1,11 @@
+# OAuth secrets — never commit
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Claude Code session files
+.claude/
